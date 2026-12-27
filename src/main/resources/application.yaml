@@ -1,3 +1,19 @@
 spring:
   application:
     name: springai
+
+  datasource:
+    url: jdbc:mysql://localhost:3307/springai_db
+    username: root
+    password: amit@5720
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+logging:
+  level:
+    com.zaxxer.hikari: DEBUG
+    org.hibernate.engine.jdbc.env.internal: DEBUG

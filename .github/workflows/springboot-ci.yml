@@ -21,5 +21,8 @@ jobs:
           java-version: '21'
           cache: maven
 
+      - name: Generate OpenAPI Sources
+        run: mvn generate-sources
+
       - name: Build Spring Boot Application
         run: mvn clean package -DskipTests
